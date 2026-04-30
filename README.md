@@ -52,11 +52,11 @@ Antes de comenzar, asegúrate de tener instalado:
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/isairey/SisMonitoreoCorazon.git
+git clone https://github.com/isairey/SisMonitoreoFam.git
 ```
 Acceder al proyecto:
 ```
-cd SisMonitoreoCorazon
+cd SisMonitoreoFam
 ```
 Instalar dependencias:
 ```
